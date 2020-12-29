@@ -1,3 +1,8 @@
+* Hosting on Heroku
+* Account Database
+  * Create account
+  * Login to existing account
+  * Authorizations for features only logged in users can access:
 * Books
 * Bookshelves
 * Reviews
