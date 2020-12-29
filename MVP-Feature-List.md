@@ -6,6 +6,8 @@
 # Books
 # Bookshelves
 # Reviews
+  * User can post review to review page
+  * User can give a movie a score (Parameters TBD)
 # Read Status (will read, have read, etc.)
 
 # Bonus: Voting
