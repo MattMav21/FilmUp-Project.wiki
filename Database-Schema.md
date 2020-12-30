@@ -4,15 +4,14 @@ Schema for PostgresQL using Sequelize ORM
 
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
-| Placeholder | Placeholder | Placeholder |
-| Placeholder | Placeholder | Placeholder |
+| id | integer | not null, primary key |
+| email | string | not null, indexed, unique |
+| hashedPassword | string | not null |
+| firstName | string | not null |
+| lastName | string | not null |
+| createdAt | datetime 	| not null |
+| updatedAt | datetime 	| not null |
 * 
 * 
 * 
 
-id 	integer 	not null, primary key
-username 	string 	not null, indexed, unique
-email 	string 	not null, indexed, unique
-hashedPassword 	string 	not null
-createdAt 	datetime 	not null
-updatedAt 	datetime 	not null
