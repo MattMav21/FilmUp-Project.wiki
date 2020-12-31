@@ -21,8 +21,8 @@ Feature list for a minimum viable product
 # Reviews & Watched Status
   * User can write a review on the movie page
   * Once a review is done it will also mark the movie as watched for that user
-  * 
-  * User can mark a movie as one they want to watch
+  * User can mark a movie as watched without leaving a review
+
 
 # Production README
   * Brief explanation of the application
@@ -42,10 +42,8 @@ Feature list for a minimum viable product
 
 
 # Bonus: Separate Review & Watched Status Functionality
-  * 
+  * User can independently post a review and mark a movie as watched without the functionalities being linked to one another
 
 
 # Bonus: Search across multiple models
-
-
-# Bonus: Tags
+  * User can search for movies, other users and movie genres using a single search bar
