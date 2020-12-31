@@ -5,6 +5,21 @@
   * As a logged in user, I want to be able to log out, so that I can protect my user information.
 ## User Story 3
   * As a new user, I want to be able to create an account, so that I can interact with the site.
+### Questions
+  * Will the user enter a username or an email address to login?
+    * User will login via email and password.
+  * What routes should we use for the landing page?
+    * User will use / route for basic landing page.
+  * What routes should we use for login?
+    * User will login via /login route or the landing page
+  * What route should we use for sign up?
+    * User will sign up via /sign-up route
+  * What happens in the user doesn't exist yet?
+    * We display a message "Invalid credentials, please check again or create an account"
+  * What happens if the user enters a wrong password?
+    * We display a message "Invalid credentials, please check again or create an account"
+  * Should logging in use session-based authentication or token-based authentication?
+    * Session-based
 
 # Movies
 ## User Story 1
@@ -17,6 +32,10 @@
   * As a logged in user, I want to be able to delete a movie from my vault, so that I can alter my personal collection of movies. 
 ## User Story 3
   * As a logged in user, I want to be able to access my vault, so that I can view my personal collection of movies.
+## User Story 4
+  * As a logged in user, I want to be able to create & name additional vaults, so that I can better organize my collection of movies.
+## User Story 5
+  * As a logged in user, I want to be able to delete my additional vaults, so that I clean up my profile.
 
 # Reviews & Watched Status
 ## User Story 1
