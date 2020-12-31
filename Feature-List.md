@@ -14,7 +14,8 @@ Feature list for a minimum viable product
   * Accessible to anyone
 
 # Movie Vaults
-  * User's personal collection of movies
+  * User's personal collections of movies
+  * User can create & delete a vault
   * User can add & remove movies from their vault
   * Watched / Want to Watch category
 
