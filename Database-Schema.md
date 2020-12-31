@@ -24,17 +24,7 @@ Schema for PostgresQL using Sequelize ORM
 | description | text | not null |
 | releaseDate | dateonly |  |
 | posterPath | string |  |
-| createdAt | datetime 	| not null |
-| updatedAt | datetime 	| not null |
-* 
-* 
-* 
-
-## Cast
-
-| Column Name | Data Type | Details |
-| ----------- | ----------- |  ----------- |
-| id | integer | not null, primary key |
+| genreId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * 
@@ -46,6 +36,9 @@ Schema for PostgresQL using Sequelize ORM
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
+| content | text | not null |
+| movieId | integer | not null |
+| userId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * 
@@ -58,6 +51,7 @@ Schema for PostgresQL using Sequelize ORM
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
+| name | string | not null, unique |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * 
@@ -70,20 +64,52 @@ Schema for PostgresQL using Sequelize ORM
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
+| userId | integer | not null |
+| movieId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * 
 * 
 * 
 
-## movies_casts
+
+## Watched_Movies
 
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
+| userId | integer | not null |
+| movieId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * 
 * 
 * 
 
+
+## Cast
+
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| name | string | not null |
+| picturePath | string |  |
+| createdAt | datetime 	| not null |
+| updatedAt | datetime 	| not null |
+* 
+* 
+* 
+
+
+## Movies_Casts
+
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| movieId | integer | not null |
+| castId | integer | not null |
+| createdAt | datetime 	| not null |
+| updatedAt | datetime 	| not null |
+* 
+* 
+* 
