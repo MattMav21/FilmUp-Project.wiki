@@ -18,11 +18,20 @@
 ## User Story 3
   * As a logged in user, I want to be able to access my vault, so that I can view my personal collection of movies.
 
-# Review
+# Reviews & Watched Status
 ## User Story 1
-  * As a logged in user, I want to be able to leave a review, so that I can share my thoughts on a movie. 
+  * As a logged in user, I want to be able to leave a review, so that I can share my thoughts on a movie.
+## User Story 2
+  * As a logged in user, I want to be able to delete my review, so that I can retract my comment.
+## User Story 3
+  * As a logged in user, I want to be able to edit my review, so that I can change what I wrote.
+## User Story 4
+  * As a logged in user, I want to be able to indicate that I have watched a movie, so I can keep track of the movies I have watched.
+## User Story 5
+  * As a logged in user, I want to be able to indicate that I have not watched a movie, so I can keep track of the movies I have watched.
+ 
 
-# Voting
+# Voting (BONUS)
 ## User Story 1
   * As a logged in user, I want to be able to upvote a movie, so that I can leave a positive review of the movie.
 ## User Story 2
