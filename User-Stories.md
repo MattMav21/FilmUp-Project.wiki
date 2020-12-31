@@ -18,7 +18,11 @@
 ## User Story 3
   * As a logged in user, I want to be able to access my vault, so that I can view my personal collection of movies.
 
-# Reviews (Voting)
+# Review
+## User Story 1
+  * As a logged in user, I want to be able to leave a review, so that I can share my thoughts on a movie. 
+
+# Voting
 ## User Story 1
   * As a logged in user, I want to be able to upvote a movie, so that I can leave a positive review of the movie.
 ## User Story 2
@@ -29,4 +33,5 @@
   * As a logged in user, I want to be able to revoke my downvote, so that I can leave an unopinionated review of the movie. 
 ## User Story 5
   * As an unauthorized user, I want to be able to view a movie's review, so that I can see how well or poor a movie has reviewed.
+
 
