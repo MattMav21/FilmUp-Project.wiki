@@ -1,5 +1,6 @@
 Schema for PostgresQL using Sequelize ORM
 
+
 ## Users
 
 | Column Name | Data Type | Details |
@@ -11,9 +12,12 @@ Schema for PostgresQL using Sequelize ORM
 | lastName | string | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
-* 
-* 
-* 
+* //unique index on username PLACEHOLDER
+* //unique index on email PLACEHOLDER
+* //Sequelize hasMany Chirps association PLACEHOLDER
+* //Sequelize hasMany Likes association PLACEHOLDER
+* //Sequelize belongsToMany Chirps through Likes as LikedChirps association PLACEHOLDER
+
 
 ## Movies
 
@@ -30,6 +34,7 @@ Schema for PostgresQL using Sequelize ORM
 * 
 * 
 * 
+
 
 ## Reviews
 
