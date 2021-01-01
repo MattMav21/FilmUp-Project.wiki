@@ -24,6 +24,13 @@
 # Movies
 ## User Story 1
   * As any user, I want to be able to view movies, so that I can see what movies are available.
+### Questions
+  * Will users to view movies without logging in?
+    * Yes
+  * Will the watched button be available to users who are not logged in?
+    * Yes, but clicking it will redirect them to login/sign up page.
+  * What route should we use to view movies?
+    * User will use route /movies/:id
 
 # Vault
 ## User Story 1
@@ -36,6 +43,17 @@
   * As a logged in user, I want to be able to create & name additional vaults, so that I can better organize my collection of movies.
 ## User Story 5
   * As a logged in user, I want to be able to delete my additional vaults, so that I clean up my profile.
+### Questions
+  * Will a user who is not logged in be able to create a vault?
+    * No
+  * Will a user who is not logged in be able to view other users vaults?
+    * No, trying will redirect them to the login/sign up page.
+  * Will a user have a mix limit of vaults?
+    * Yes, a user can have a max of ten vaults.
+  * What route should be used to get to the list of vaults?
+    * The user would use /vaults
+  * What route should be used to get to the specific vault?
+    * The user would use /vaults/:id
 
 # Reviews & Watched Status
 ## User Story 1
@@ -48,6 +66,11 @@
   * As a logged in user, I want to be able to indicate that I have watched a movie, so I can keep track of the movies I have watched.
 ## User Story 5
   * As a logged in user, I want to be able to indicate that I have not watched a movie, so I can keep track of the movies I have watched.
+### Questions
+  * How will our user submit a review?
+    * Via a review box and a button to submit.
+  * What will happen if a user who is not logged in tries to submit a review?
+    * We redirect them to the login login/sign-up
  
 
 # Voting (BONUS)
