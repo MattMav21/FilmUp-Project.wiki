@@ -12,11 +12,9 @@ Schema for PostgresQL using Sequelize ORM
 | lastName | string | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
-* //unique index on username PLACEHOLDER
-* //unique index on email PLACEHOLDER
-* //Sequelize hasMany Chirps association PLACEHOLDER
-* //Sequelize hasMany Likes association PLACEHOLDER
-* //Sequelize belongsToMany Chirps through Likes as LikedChirps association PLACEHOLDER
+* unique index on email
+* Sequelize hasMany Vaults association
+* Sequelize belongsToMany Movies through watched_movies association
 
 
 ## Movies
@@ -31,24 +29,24 @@ Schema for PostgresQL using Sequelize ORM
 | genreId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
-* 
-* 
-* 
+* index on email
+* Sequelize belongsTo Genres association
+* Sequelize belongsToMany Vaults through vaults_movies association
+* Sequelize belongsToMany Users through watched_movies association
 
 
-## Reviews
+## Watched_Movies
 
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
 | content | text | not null |
-| movieId | integer | not null |
 | userId | integer | not null |
+| movieId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
-* 
-* 
-* 
+* Sequelize belongsTo Users association
+* Sequelize belongsTo Movies association
 
 
 ## Genres
@@ -59,9 +57,8 @@ Schema for PostgresQL using Sequelize ORM
 | name | string | not null, unique |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
-* 
-* 
-* 
+* unique index on name
+* Sequelize hasMany Movies association
 
 
 ## Vaults
@@ -69,52 +66,26 @@ Schema for PostgresQL using Sequelize ORM
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| userId | integer | not null |
-| movieId | integer | not null |
-| createdAt | datetime 	| not null |
-| updatedAt | datetime 	| not null |
-* 
-* 
-* 
-
-
-## Watched_Movies
-
-| Column Name | Data Type | Details |
-| ----------- | ----------- |  ----------- |
-| id | integer | not null, primary key |
-| userId | integer | not null |
-| movieId | integer | not null |
-| createdAt | datetime 	| not null |
-| updatedAt | datetime 	| not null |
-* 
-* 
-* 
-
-
-## Cast
-
-| Column Name | Data Type | Details |
-| ----------- | ----------- |  ----------- |
-| id | integer | not null, primary key |
 | name | string | not null |
-| picturePath | string |  |
+| userId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
-* 
-* 
-* 
+* Sequelize belongsTo Users association
+* Sequelize belongsToMany Movies through vaults_movies association
 
 
-## Movies_Casts
+## Vaults_Movies
 
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
+| vaultId | integer | not null |
 | movieId | integer | not null |
-| castId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
-* 
-* 
-* 
+
+
+# Bonus
+## Reviews
+## Cast
+## Movies_Casts
