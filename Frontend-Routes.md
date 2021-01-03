@@ -18,10 +18,13 @@
   * Log out page
 
 # /movies
+  * Collection of movies
 
 # /movie/:id
 ## Add watch status to the movie (POST)
 ## Remove the watch status from the movie (PATCH)
 ## Post a review to a page (PATCH)
+
+# /genres (BONUS)
 
 
