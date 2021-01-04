@@ -40,7 +40,7 @@ Schema for PostgresQL using Sequelize ORM
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| content | text | not null |
+| content | text |  |
 | userId | integer | not null, foreign key |
 | movieId | integer | not null, foreign key |
 | createdAt | datetime 	| not null |
