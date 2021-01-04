@@ -26,7 +26,7 @@ Schema for PostgresQL using Sequelize ORM
 | description | text | not null |
 | releaseDate | dateonly |  |
 | posterPath | string |  |
-| genreId | integer | not null |
+| genreId | integer | not null, foreign key |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * index on email
@@ -41,8 +41,8 @@ Schema for PostgresQL using Sequelize ORM
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
 | content | text | not null |
-| userId | integer | not null |
-| movieId | integer | not null |
+| userId | integer | not null, foreign key |
+| movieId | integer | not null, foreign key |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * Sequelize belongsTo Users association
@@ -67,7 +67,7 @@ Schema for PostgresQL using Sequelize ORM
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
 | name | string | not null |
-| userId | integer | not null |
+| userId | integer | not null, foreign key |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * Sequelize belongsTo Users association
@@ -79,8 +79,8 @@ Schema for PostgresQL using Sequelize ORM
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| vaultId | integer | not null |
-| movieId | integer | not null |
+| vaultId | integer | not null, foreign key |
+| movieId | integer | not null, foreign key |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 
