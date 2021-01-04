@@ -24,8 +24,8 @@ Schema for PostgresQL using Sequelize ORM
 | id | integer | not null, primary key |
 | title | string | not null |
 | description | text | not null |
-| releaseDate | dateonly |  |
-| posterPath | string |  |
+| releaseDate | dateonly | not null |
+| posterPath | string | not null |
 | genreId | integer | not null, foreign key |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
