@@ -45,6 +45,8 @@ Schema for PostgresQL using Sequelize ORM
 | movieId | integer | not null, foreign key |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
+* Sequelize belongsTo Users association
+* Sequelize belongsTo Movies association
 
 
 ## Genres
