@@ -1,30 +1,25 @@
-# /
-  * Landing page
-  * For users not logged in
+User-facing routes
 
-# /home
-  * For users logged in
-  * Their profile
-  * Require authentication
-## /home/vaults
+## /
+  * Landing/home page
 
-# /login
+## /login
   * Log in page
 
-# /sign-up
+## /sign-up
   * Sign up page
 
-# /logout
-  * Log out page
+## /movies
+  * Catalogue of all movies
 
-# /movies
-  * Collection of movies
+## /movies/:id
+  * Page for a single movie
 
-# /movie/:id
-## Add watch status to the movie (POST)
-## Remove the watch status from the movie (PATCH)
-## Post a review to a page (PATCH)
+## /movies/genre/:id
+  * List of all movies for a genre
 
-# /genres (BONUS)
+## /vaults
+  * A user's movie vaults
 
-
+## /vaults/:id
+  * Page for a single vault
