@@ -11,7 +11,7 @@ List of user stories for each feature
 ## [Database Schema](https://github.com/MattMav21/FilmUp-Project/wiki/Database-Schema)
 Schema for PostgresQL using Sequelize ORM
 
-## Frontend Routes
+## [Frontend Routes](https://github.com/MattMav21/FilmUp-Project/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
 ## API Documentation
