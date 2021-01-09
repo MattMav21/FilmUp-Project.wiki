@@ -13,6 +13,3 @@ Schema for PostgresQL using Sequelize ORM
 
 ## [Frontend Routes](https://github.com/MattMav21/FilmUp-Project/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
-
-## API Documentation
-API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
