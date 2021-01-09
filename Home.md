@@ -1,6 +1,6 @@
 Welcome to the FilmUp wiki.
 
-FilmUp is a web application inspired on GoodReads, but focused on movies instead of books. The application allows users search, collect and review movies.
+FilmUp is a web application inspired on [GoodReads](https://www.goodreads.com/), but focused on movies instead of books. The application allows users search, collect and review movies.
 
 ## [Feature List](https://github.com/MattMav21/FilmUp-Project/wiki/Feature-List)
 Feature list for a minimum viable product
